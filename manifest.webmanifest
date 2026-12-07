@@ -1,1 +1,19 @@
-{"name":"UTILIZA","short_name":"UTILIZA","description":"Ferramentas gratuitas em um só lugar.","start_url":"./","display":"standalone","background_color":"#f6f8fc","theme_color":"#101827","lang":"pt-BR","icons":[]}
+{
+  "name": "UTILIZA",
+  "short_name": "UTILIZA",
+  "description": "Ferramentas gratuitas em um só lugar.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#03050d",
+  "theme_color": "#03050d",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "assets/logo-app.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
