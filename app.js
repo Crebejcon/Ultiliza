@@ -70,6 +70,7 @@ function openSpecial(id){current=tools.find(t=>t.id===id);openTool(id);if(["task
 $("#toolsGrid").addEventListener("click",e=>{let b=e.target.closest("[data-id]");if(b)openSpecial(b.dataset.id)});
 $("#categories").addEventListener("click",e=>{let b=e.target.closest("[data-category]");if(b){activeCategory=b.dataset.category;render()}});
 $("#searchInput").addEventListener("input",e=>{search=e.target.value.trim().toLocaleLowerCase("pt-BR");render()});
+document.querySelectorAll("[data-quick]").forEach(b=>b.addEventListener("click",()=>{$("#searchInput").value=b.dataset.quick;search=b.dataset.quick.toLocaleLowerCase("pt-BR");activeCategory="Todos";render();$("#searchInput").focus()}));
 $("#clearSearch").onclick=()=>{$("#searchInput").value="";search="";render()};
 $("#closeDialog").onclick=()=>modal.close();
 body.addEventListener("click",e=>{if(e.target.id==="execute")execute();if(e.target.id==="copyResult")navigator.clipboard?.writeText($("#output").textContent).then(()=>out($("#output").textContent+"\n(Copiado)")).catch(()=>out("Não foi possível copiar automaticamente."))});
