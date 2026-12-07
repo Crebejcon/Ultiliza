@@ -52,3 +52,62 @@ footer .brand-logo{background:#03050d}
 .secondary-btn{background:#0a1120;border-color:#263957;color:#eaf2ff}
 .task-row{border-color:#1b2b49}
 @media(max-width:600px){.hero{background:linear-gradient(145deg,#050a16,#071b37 58%,#19082e);border-color:#17345c}}
+
+/* UTILIZA — redesign premium */
+:root{--bg:#03050b;--surface:#080d18;--text:#f5f8ff;--muted:#9aa8bd;--line:#1b2940;--primary:#087cff;--primary2:#05c8ee;--soft:#0c1c35;--shadow:0 18px 55px #0008}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:#03050b;color:var(--text);font-family:'DM Sans',sans-serif}
+.topbar{height:82px;padding:0 max(calc((100vw - 1240px)/2),28px);background:#03050bf2;border-bottom:1px solid #17243a;position:sticky;top:0;z-index:20}
+.brand-logo{width:205px;height:58px;object-fit:contain;background:#03050b}
+.top-nav{display:flex;gap:32px;margin-left:auto;margin-right:34px}
+.top-nav a{color:#9eacc2;text-decoration:none;font-size:13px;font-weight:600;transition:.2s}
+.top-nav a:hover{color:#16c8f1}
+.top-actions{gap:15px}.privacy{font-size:11px;letter-spacing:.2px;color:#a9b8cc}.privacy i{background:#08d6b0;box-shadow:0 0 10px #08d6b0}
+.icon-btn{border:1px solid #243653;background:#091222;color:#d8eaff;border-radius:12px}
+main{max-width:1240px;margin:auto;padding:0 28px}
+.hero{max-width:none;min-height:440px;margin:34px 0 76px;padding:66px 72px;border:1px solid #1a3458;border-radius:30px;background:radial-gradient(ellipse at 78% 50%,#112f63 0%,#091a35 30%,transparent 62%),linear-gradient(112deg,#070d19 0%,#081326 55%,#100a20 100%);box-shadow:0 28px 70px #0008;gap:35px}
+.hero:before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;background:linear-gradient(115deg,#0bc9ee66,#125bdb22 50%,#9700e866);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none}
+.hero-copy{max-width:620px}.eyebrow{font-size:10px;letter-spacing:2.2px;font-weight:800;color:#10c9ef;display:inline-flex;align-items:center;gap:9px}
+.eyebrow-dot,.live-dot{width:7px;height:7px;display:inline-block;border-radius:50%;background:#09d2ed;box-shadow:0 0 12px #09d2ed}
+.hero h1{font:800 clamp(40px,5.2vw,64px)/1.08 Manrope,sans-serif;letter-spacing:-2.8px;margin:23px 0 18px;color:#f8fbff}
+.hero h1 em{font-style:normal;background:linear-gradient(95deg,#05d5f2 0%,#1671ff 48%,#b100ef 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:15px;line-height:1.8;color:#aebbd0;max-width:510px;margin:0 0 28px}
+.searchbox{height:62px;max-width:580px;border:1px solid #dce7f7;border-radius:14px;box-shadow:0 14px 38px #0005;padding:0 18px}
+.searchbox>span{color:#176cff}.searchbox input{font-size:14px}.searchbox kbd{color:#66758c}
+.quick-tags{gap:9px;margin-top:17px}.quick-tags button{padding:8px 13px;border-radius:30px;border:1px solid #31527b;background:#0b1b32;color:#c7d9f1;font-size:11px}
+.quick-tags button:hover{border-color:#0cc8ef;background:#0b2b4b;color:#fff}
+.hero-art{width:390px;height:320px;display:flex;flex-direction:column;align-items:center;justify-content:center;position:relative;transform:none}
+.hero-logo-frame{width:282px;height:282px;border-radius:44px;display:grid;place-items:center;position:relative;background:linear-gradient(145deg,#071529,#050811);border:1px solid transparent;background-clip:padding-box;box-shadow:0 0 0 1px #1456a966,0 0 50px #075cff28,0 25px 65px #0009;overflow:hidden}
+.hero-logo-frame:before{content:"";position:absolute;inset:0;border-radius:44px;padding:2px;background:linear-gradient(145deg,#08d5ef,#075cff 52%,#a000ec);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude}
+.hero-app-logo{width:90%;height:90%;object-fit:contain;position:relative;z-index:1;filter:drop-shadow(0 10px 22px #075cff55)}
+.hero-logo-glow{position:absolute;width:180px;height:180px;background:#6412ed;filter:blur(85px);opacity:.24;right:-35px;bottom:-40px}
+.hero-caption{display:flex;align-items:center;gap:9px;margin-top:20px;color:#9eb1ce;font-size:11px;letter-spacing:.4px}.hero-caption b{color:#3b72bf}
+.section-head{max-width:none;margin:0 0 22px;padding:0;align-items:end}.section-head h2{font:750 29px/1.2 Manrope,sans-serif;letter-spacing:-1px;color:#f4f7ff;margin:10px 0 0}
+.section-subtitle{color:#8797b0;font-size:13px;margin:8px 0 0}.result-count{font-size:11px;color:#8fa2bd}
+.categories{max-width:none;margin:0 0 26px;padding:0 0 13px;gap:10px}
+.category{padding:11px 16px;border-radius:11px;background:#080e1a;border:1px solid #1c2b43;color:#a6b5ca;font-size:12px;transition:.2s}
+.category.active,.category:hover{background:linear-gradient(110deg,#09294b,#1b1037);border-color:#087cff;color:#fff;box-shadow:0 4px 18px #075cff20}
+.tools-grid{max-width:none;margin:0;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.tool-card{min-height:176px;border-radius:17px;background:linear-gradient(150deg,#0b1424,#070b14);border:1px solid #1b2a43;box-shadow:0 8px 24px #0003;transition:transform .22s,border-color .22s,box-shadow .22s}
+.tool-card:hover{transform:translateY(-4px);border-color:#176bd0;box-shadow:0 18px 35px #0007,0 0 25px #075cff18}
+.tool-main{min-height:176px;padding:23px 42px 22px 21px}
+.tool-icon{width:46px;height:46px;border-radius:14px;margin-bottom:18px;background:linear-gradient(145deg,#092b4d,#1c1240);border:1px solid #164c79;color:#14c9ef;font-size:21px}
+.tool-main h3{font-size:14px;font-weight:700;color:#f1f6ff;margin-bottom:7px}
+.tool-main p{font-size:11px;line-height:1.55;color:#8fa0b8}
+.tool-main .tool-arrow{color:#4774a9;top:25px;right:19px}
+.tool-fav{background:#0a1424;border:1px solid #263d5b;color:#b39aff}
+.info-strip{max-width:none;margin:65px 0 70px;padding:25px 28px;border-radius:17px;background:linear-gradient(110deg,#081629,#100d22);border:1px solid #1b3455}
+.info-strip b{color:#edf6ff;font-size:14px}.info-strip p{color:#9aabc3;font-size:12px;line-height:1.6}.info-icon{background:#082a43;color:#13d0ed;border:1px solid #14527c}.shield{color:#09d5b1}
+footer{background:#03050b;border-top:1px solid #17243a;padding:35px 20px 30px;color:#8192aa}
+footer .brand{justify-content:center}.footer-brand .brand-logo{width:175px;height:50px}
+footer p{font-size:12px;color:#a8b6ca;margin:12px 0 8px}footer small{font-size:10px;color:#63748c}
+.tool-dialog{background:#080e1a;border:1px solid #29405f;border-radius:22px;color:#f4f7ff}
+.dialog-head{border-color:#1d304a}.dialog-head h2{color:#f4f7ff}
+.field input,.field textarea,.field select{background:#050a13;border-color:#263b58;color:#f3f7ff}
+.output{background:#0c1b31;border:1px solid #21456b;color:#eef7ff}
+.secondary-btn{background:#0a1424;border-color:#2a405e;color:#e5efff}
+.primary-btn,.action-btn{background:linear-gradient(100deg,#087cff,#1457e8 55%,#8200dc);border:0;box-shadow:0 8px 22px #075cff32}
+.task-row{border-color:#1c2e47}
+@media(max-width:1000px){.hero{padding:52px 42px}.hero-art{width:300px}.hero-logo-frame{width:240px;height:240px}.tools-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){.topbar{height:70px;padding:0 18px}.top-nav{display:none}.brand-logo{width:165px;height:48px}.top-actions{gap:9px}.privacy{font-size:10px}main{padding:0 16px}.hero{margin:18px 0 52px;padding:35px 25px;min-height:0;display:block;border-radius:22px}.hero-copy{max-width:none}.hero h1{font-size:clamp(37px,9vw,48px);letter-spacing:-1.8px;margin:18px 0 14px}.hero p{font-size:13px;line-height:1.7}.hero-art{display:none}.searchbox{height:56px}.quick-tags{gap:7px}.quick-tags button{font-size:10px;padding:8px 11px}.section-head{margin-bottom:18px}.section-head h2{font-size:23px}.section-subtitle{font-size:12px}.categories{margin-bottom:18px;overflow-x:auto}.tools-grid{margin:0;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.tool-card{min-height:160px;border-radius:14px}.tool-main{min-height:160px;padding:16px 35px 16px 15px}.tool-icon{width:40px;height:40px;margin-bottom:13px}.tool-main h3{font-size:12px}.tool-main p{font-size:10px}.tool-main .tool-arrow{right:13px;top:18px}.tool-fav{right:7px;top:7px;width:27px;height:27px}.info-strip{margin:42px 0;padding:17px}.info-strip b{font-size:12px}.info-strip p{font-size:11px}.result-count{font-size:10px}footer .footer-brand .brand-logo{width:150px;height:44px}}
+@media(max-width:380px){.privacy{display:none}.hero{padding:30px 19px}.tools-grid{grid-template-columns:1fr}.tool-main{min-height:140px}.tool-card{min-height:140px}}
