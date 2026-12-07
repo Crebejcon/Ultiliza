@@ -12,22 +12,22 @@
 <body>
   <header class="topbar">
     <a class="brand" href="#" aria-label="UTILIZA início"><img src="assets/logo-site.svg" alt="UTILIZA" class="brand-logo"></a>
-    <div class="top-actions"><span class="privacy"><i></i> Gratuito • Sem cadastro</span><button class="icon-btn" id="themeBtn" aria-label="Alternar tema">◐</button></div>
+    <nav class="top-nav" aria-label="Navegação principal"><a href="#ferramentas">Ferramentas</a><a href="#privacidade">Privacidade</a></nav><div class="top-actions"><span class="privacy"><i></i> 100% gratuito</span><button class="icon-btn" id="themeBtn" aria-label="Alternar tema">◐</button></div>
   </header>
 
   <main>
     <section class="hero">
       <div class="hero-copy">
-        <span class="eyebrow">FERRAMENTAS PARA O DIA A DIA</span>
-        <h1>Tudo o que você precisa.<br><em>Em um só lugar.</em></h1>
-        <p>Ferramentas rápidas, gratuitas e fáceis de usar. Sem cadastro e sem complicação.</p>
+        <span class="eyebrow"><span class="eyebrow-dot"></span> SUA CENTRAL DE FERRAMENTAS DIGITAIS</span>
+        <h1>Menos tarefas.<br><em>Mais possibilidades.</em></h1>
+        <p>Uma coleção de ferramentas práticas para criar, calcular, converter e organizar. Tudo em um só lugar.</p>
         <label class="searchbox"><span>⌕</span><input id="searchInput" type="search" placeholder="O que você precisa fazer?" autocomplete="off"><kbd>/</kbd></label>
         <div class="quick-tags"><button data-quick="calculadora">Calculadora</button><button data-quick="porcentagem">Porcentagem</button><button data-quick="texto">Contar texto</button><button data-quick="conversor">Conversor</button></div>
       </div>
-      <div class="hero-art" aria-hidden="true"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="float-card card-a">％ <b>Porcentagem</b><small>Cálculo rápido</small></div><div class="float-card card-b">⌗ <b>Texto</b><small>Organize ideias</small></div><div class="hero-symbol">U<span>.</span></div></div>
+      <div class="hero-art" aria-label="Identidade visual UTILIZA"><div class="hero-logo-frame"><img src="assets/logo-app.svg" alt="" class="hero-app-logo"><span class="hero-logo-glow"></span></div><div class="hero-caption"><span class="live-dot"></span> UTILIZA <b>•</b> Tudo conectado em um só lugar</div></div>
     </section>
 
-    <section class="section-head"><div><span class="eyebrow">EXPLORE</span><h2>O que vamos fazer hoje?</h2></div><span class="result-count" id="resultCount">Carregando ferramentas...</span></section>
+    <section class="section-head" id="ferramentas"><div><span class="eyebrow">BIBLIOTECA UTILIZA</span><h2>Encontre a ferramenta certa</h2><p class="section-subtitle">Acesse rapidamente o que você precisa.</p></div><span class="result-count" id="resultCount">Carregando ferramentas...</span></section>
     <nav class="categories" id="categories" aria-label="Categorias">
       <button class="category active" data-category="Todos">✦ <span>Todos</span></button>
       <button class="category" data-category="Matemática">＋ <span>Matemática</span></button>
@@ -41,10 +41,10 @@
     <section class="tools-grid" id="toolsGrid" aria-live="polite"></section>
     <section class="empty-state" id="emptyState" hidden><div>⌕</div><h3>Nenhuma ferramenta encontrada</h3><p>Tente outro termo ou escolha uma categoria.</p><button class="primary-btn" id="clearSearch">Limpar busca</button></section>
 
-    <section class="info-strip"><div class="info-icon">⌁</div><div><b>Privacidade em primeiro lugar</b><p>As ferramentas são executadas no seu navegador. Seus dados não precisam ser enviados para um servidor.</p></div><span class="shield">✓</span></section>
+    <section class="info-strip" id="privacidade"><div class="info-icon">⌁</div><div><b>Privacidade em primeiro lugar</b><p>As ferramentas são executadas no seu navegador. Seus dados não precisam ser enviados para um servidor.</p></div><span class="shield">✓</span></section>
   </main>
 
-  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">U</span><span>UTILIZA</span></a><p>Tudo o que você precisa. Em um só lugar.</p><small>© <span id="year"></span> UTILIZA. Feito para facilitar seu dia.</small></footer>
+  <footer><a class="brand footer-brand" href="#" aria-label="UTILIZA início"><img src="assets/logo-site.svg" alt="UTILIZA" class="brand-logo"></a><p>Tudo o que você precisa. Em um só lugar.</p><small>© <span id="year"></span> UTILIZA. Tecnologia prática para o seu dia.</small></footer>
 
   <dialog id="toolDialog" class="tool-dialog"><div class="dialog-head"><div><span class="eyebrow" id="dialogCategory"></span><h2 id="dialogTitle">Ferramenta</h2></div><button class="icon-btn close-btn" id="closeDialog" aria-label="Fechar">✕</button></div><div id="toolContent" class="tool-content"></div></dialog>
   <script src="app.js"></script>
