@@ -34,7 +34,7 @@ case'tasks':html=field('Nova tarefa','task','O que você precisa fazer?')+btn('A
 case'random':html=field('Mínimo','min','1','number')+field('Máximo','max','100','number')+btn('Gerar número')+output();break;
 case'password':html=field('Quantidade de caracteres','len','16','number')+`<label class="field"><span><input type="checkbox" id="symbols" checked style="width:auto"> Incluir símbolos</span></label>`+btn('Gerar senha')+output();break;
 }
-content.innerHTML=html;dialog.showModal();if(id==='counter')$('#txt').addEventListener('input',countText);if(id==='tasks')renderTasks()}
+content.innerHTML=html;if(id==='units')$('#kind').addEventListener('change',()=>{const k=$('#kind').value;const opts=k==='temp'?['°C','°F','K']:k==='mass'?['g','kg','mg']:['m','km','cm','mm'];$('#from').innerHTML=opts.map(x=>'<option>'+x+'</option>').join('');$('#to').innerHTML=opts.map(x=>'<option>'+x+'</option>').join('')});dialog.showModal();if(id==='counter')$('#txt').addEventListener('input',countText);if(id==='tasks')renderTasks()}
 function show(v){const o=$('#output');if(o)o.textContent=v}
 function num(id){return Number($('#'+id).value)}
 function countText(){const v=$('#txt').value;const words=v.trim()?v.trim().split(/\s+/).length:0;show(words+' palavras • '+v.length+' caracteres • '+(v? v.split('\n').length:0)+' linhas')}
