@@ -1,4 +1,4 @@
-const CACHE='utiliza-v9';
+const CACHE='utiliza-v10';
 const FILES=['./','./index.html','./styles.css?v=9','./app.js','./manifest.webmanifest','./assets/logo-new.jpg','./assets/logo-new.jpg'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(FILES);await self.skipWaiting()})()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(key=>key.startsWith('utiliza-')&&key!==CACHE).map(key=>caches.delete(key)));await self.clients.claim()})()));
