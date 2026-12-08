@@ -247,3 +247,27 @@ footer p{color:#c4b5d1!important}
 .pricing-note{max-width:850px;margin:20px auto 0;text-align:center;color:#95869f;font-size:10px;line-height:1.7}
 @media(max-width:1050px){.pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.pricing-section{margin-bottom:55px;padding-top:25px}.pricing-heading{margin-bottom:22px}.pricing-heading p{font-size:12px}.pricing-grid{grid-template-columns:1fr;gap:12px}.plan-card{padding:21px}.plan-description{min-height:0}.plan-price{font-size:31px}}
+
+
+/* CONTA E AUTENTICACAO UTILIZA */
+.account-btn{border:1px solid #8750ae;background:linear-gradient(110deg,#32134c,#61258a);color:#fff;border-radius:11px;padding:10px 14px;font:700 12px 'DM Sans',sans-serif;cursor:pointer;box-shadow:0 0 18px #a43cff24}
+.account-btn:hover{border-color:#d18aff;box-shadow:0 0 22px #a43cff55}
+.account-dialog{width:min(440px,calc(100% - 28px));border:1px solid #8042a9;border-radius:20px;padding:25px;background:linear-gradient(145deg,#171020,#09070e);color:#fff;box-shadow:0 25px 90px #000e,0 0 40px #8c2be42b}
+.account-dialog::backdrop{background:#030106c9;backdrop-filter:blur(5px)}
+.account-dialog-head{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:22px}
+.account-dialog-head h2{margin:8px 0 0;font-size:24px}
+#authForm{display:grid;gap:13px}
+.auth-field{display:grid;gap:7px;color:#d8c6e7;font-size:12px;font-weight:700}
+.auth-field input{width:100%;box-sizing:border-box;padding:13px 14px;border-radius:10px;border:1px solid #55366c;background:#09070e;color:#fff;font:14px 'DM Sans',sans-serif;outline:none}
+.auth-field input:focus{border-color:#bd65ff;box-shadow:0 0 0 3px #a43cff20}
+.auth-submit{border:0;border-radius:10px;padding:13px;background:linear-gradient(105deg,#7624c9,#a13be9 55%,#d343d1);color:#fff;font-weight:800;cursor:pointer}
+.auth-submit:disabled{opacity:.6;cursor:wait}
+.auth-switch{border:0;background:transparent;color:#d4a4f4;padding:9px;cursor:pointer}
+.auth-status{min-height:18px;margin:0;color:#cba2e9;font-size:12px;line-height:1.5}
+.auth-status.is-error{color:#ff9aab}
+.account-summary{position:fixed;z-index:30;right:18px;top:88px;width:min(280px,calc(100vw - 36px));padding:18px;display:grid;gap:8px;border:1px solid #70408d;border-radius:15px;background:#110b19;color:#fff;box-shadow:0 18px 50px #000b}
+.account-summary[hidden]{display:none}
+.account-summary span{font-size:11px;color:#b8a9c8;overflow-wrap:anywhere}
+.account-summary strong{font-size:12px;color:#d8a9ff;margin:6px 0}
+.account-summary button{border:1px solid #674080;background:#21132e;color:#ead8f8;border-radius:9px;padding:10px;cursor:pointer}
+@media(max-width:760px){.top-actions .privacy{display:none}.account-btn{padding:9px 10px;font-size:10px}.account-summary{top:80px;right:10px}}
