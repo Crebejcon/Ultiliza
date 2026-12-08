@@ -207,3 +207,16 @@ footer p{color:#c4b5d1!important}
   .hero-logo-frame{animation:utilizaGlow 5s ease-in-out infinite alternate}
   @keyframes utilizaGlow{from{box-shadow:0 0 0 1px #a34de0,0 0 38px #a13df033,0 25px 70px #000b}to{box-shadow:0 0 0 1px #d16cff,0 0 65px #a13df077,0 25px 70px #000b}}
 }
+
+/* LOGO OFICIAL UTILIZA v9 */
+.topbar .brand-logo,.footer-brand .brand-logo{
+ width:66px!important;height:66px!important;max-height:66px!important;
+ object-fit:contain!important;border-radius:14px!important;
+ background:transparent!important;filter:drop-shadow(0 0 14px #a23cff66)!important;
+}
+.topbar{height:82px!important}
+.footer-brand .brand-logo{width:74px!important;height:74px!important}
+@media(max-width:760px){
+ .topbar{height:74px!important}
+ .topbar .brand-logo{width:58px!important;height:58px!important;max-height:58px!important}
+}
