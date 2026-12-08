@@ -1,5 +1,5 @@
-const CACHE='utiliza-v8';
-const FILES=['./','./index.html','./styles.css?v=8','./app.js','./manifest.webmanifest','./assets/logo-site.svg','./assets/logo-app.svg'];
+const CACHE='utiliza-v9';
+const FILES=['./','./index.html','./styles.css?v=9','./app.js','./manifest.webmanifest','./assets/logo-new.jpg','./assets/logo-new.jpg'];
 self.addEventListener('install',event=>event.waitUntil((async()=>{const cache=await caches.open(CACHE);await cache.addAll(FILES);await self.skipWaiting()})()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{const keys=await caches.keys();await Promise.all(keys.filter(key=>key.startsWith('utiliza-')&&key!==CACHE).map(key=>caches.delete(key)));await self.clients.claim()})()));
 self.addEventListener('fetch',event=>{if(event.request.method!=='GET')return;const url=new URL(event.request.url);const fresh=url.pathname.endsWith('/')||/\\.(html|css|js)$/.test(url.pathname);event.respondWith((async()=>{const cache=await caches.open(CACHE);if(fresh){try{const response=await fetch(event.request,{cache:'no-store'});if(response.ok)cache.put(event.request,response.clone());return response}catch(error){return await cache.match(event.request)||await cache.match('./index.html')}}const cached=await cache.match(event.request);if(cached)return cached;try{const response=await fetch(event.request);if(response.ok)cache.put(event.request,response.clone());return response}catch(error){return cached||Response.error()}})())});
