@@ -7,13 +7,13 @@
   <meta name="description" content="UTILIZA — mais de 100 ferramentas online gratuitas para estudos, trabalho e produtividade.">
   <title>UTILIZA — Tudo o que você precisa</title>
   <link rel="icon" type="image/svg+xml" href="assets/logo-new.jpg"><link rel="apple-touch-icon" href="assets/logo-new.jpg"><link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="styles.css?v=9">
+  <link rel="stylesheet" href="styles.css?v=10">
   <!-- utiliza-black-purple-premium-v8 -->
 </head>
 <body>
   <header class="topbar">
     <a class="brand" href="#" aria-label="UTILIZA início"><img src="assets/logo-new.jpg" alt="UTILIZA" class="brand-logo"></a>
-    <nav class="top-nav" aria-label="Navegação principal"><a href="#ferramentas">Ferramentas</a><a href="#planos">Planos</a><a href="#privacidade">Privacidade</a></nav><div class="top-actions"><span class="privacy"><i></i> Plano gratuito disponível</span><button class="icon-btn" id="themeBtn" aria-label="Alternar tema">◐</button></div>
+    <nav class="top-nav" aria-label="Navegação principal"><a href="#ferramentas">Ferramentas</a><a href="#planos">Planos</a><a href="#privacidade">Privacidade</a></nav><div class="top-actions"><span class="privacy"><i></i> Plano gratuito disponível</span><button class="account-btn" id="accountBtn" type="button">Entrar / Criar conta</button><button class="icon-btn" id="themeBtn" aria-label="Alternar tema">◐</button></div>
   </header>
 
   <main>
@@ -60,6 +60,9 @@
   <footer><a class="brand footer-brand" href="#" aria-label="UTILIZA início"><img src="assets/logo-new.jpg" alt="UTILIZA" class="brand-logo"></a><p>Tudo o que você precisa. Em um só lugar.</p><small>© <span id="year"></span> UTILIZA. Tecnologia prática para o seu dia.</small></footer>
 
   <dialog id="toolDialog" class="tool-dialog"><div class="dialog-head"><div><span class="eyebrow" id="dialogCategory"></span><h2 id="dialogTitle">Ferramenta</h2></div><button class="icon-btn close-btn" id="closeDialog" aria-label="Fechar">✕</button></div><div id="toolContent" class="tool-content"></div></dialog>
+  <dialog id="accountDialog" class="account-dialog"><div class="account-dialog-head"><div><span class="eyebrow">ÁREA DO USUÁRIO</span><h2>Acesse sua conta</h2></div><button class="icon-btn" id="authClose" type="button" aria-label="Fechar">✕</button></div><form id="authForm"><label class="auth-field" id="nameField">Nome<input id="authName" type="text" autocomplete="name" placeholder="Como podemos te chamar?" maxlength="60"></label><label class="auth-field">E-mail<input id="authEmail" type="email" autocomplete="email" required placeholder="voce@email.com"></label><label class="auth-field">Senha<input id="authPassword" type="password" autocomplete="current-password" minlength="6" required placeholder="Mínimo de 6 caracteres"></label><p id="authStatus" class="auth-status" aria-live="polite"></p><button class="auth-submit" id="authSubmit" type="submit">Entrar</button><button class="auth-switch" id="authSwitch" type="button">Ainda não tenho conta — criar</button></form></dialog><aside id="accountSummary" class="account-summary" hidden><b id="accountName">Minha conta</b><span id="accountEmail"></span><strong id="accountPlan">Plano: FREE</strong><button id="signOutBtn" type="button">Sair da conta</button></aside>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="app.js"></script>
+  <script src="auth.js"></script>
 </body>
 </html>
