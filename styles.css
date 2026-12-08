@@ -220,3 +220,30 @@ footer p{color:#c4b5d1!important}
  .topbar{height:74px!important}
  .topbar .brand-logo{width:58px!important;height:58px!important;max-height:58px!important}
 }
+
+
+/* PLANOS UTILIZA */
+.top-nav a[href="#planos"]{color:#d5a1ff}
+.pricing-section{margin:0 0 78px;padding:42px 0 0;scroll-margin-top:100px}
+.pricing-heading{text-align:center;margin:0 auto 30px;max-width:650px}
+.pricing-heading h2{font:800 clamp(26px,4vw,36px)/1.15 Manrope,sans-serif;letter-spacing:-1.2px;margin:12px 0;color:#fff}
+.pricing-heading p{margin:0;color:#b8a9c8;font-size:14px;line-height:1.7}
+.pricing-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:stretch}
+.plan-card{position:relative;display:flex;flex-direction:column;padding:23px 20px 20px;border:1px solid #39264b;border-radius:19px;background:linear-gradient(155deg,#171020,#0b0910 78%);box-shadow:0 13px 34px #0006;min-width:0}
+.plan-card.plan-featured{border-color:#a34be0;background:radial-gradient(ellipse at 50% 0,#7929aa38,transparent 58%),linear-gradient(155deg,#21102e,#0d0913 78%);box-shadow:0 14px 40px #0008,0 0 28px #a13cff20}
+.plan-top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.plan-name{font-size:12px;font-weight:800;letter-spacing:1.8px;color:#e3c4ff}
+.plan-tag{padding:5px 8px;border:1px solid #54336c;border-radius:30px;color:#c9a1e8;font-size:9px;white-space:nowrap}
+.plan-price{font:800 clamp(25px,2.6vw,32px)/1.2 Manrope,sans-serif;letter-spacing:-1px;color:#fff;margin:24px 0 9px;white-space:nowrap}
+.plan-price span{font:500 11px 'DM Sans',sans-serif;letter-spacing:0;color:#a99bb8;margin-left:4px}
+.plan-description{min-height:42px;color:#b9a9c8;font-size:11px;line-height:1.6;margin:0 0 17px}
+.plan-card ul{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:11px}
+.plan-card li{position:relative;padding-left:20px;color:#d7cde1;font-size:11px;line-height:1.5}
+.plan-card li:before{content:"✓";position:absolute;left:0;color:#c278ff;font-weight:800}
+.plan-link{display:flex;align-items:center;justify-content:center;min-height:41px;margin-top:auto;padding:10px 12px;border-radius:10px;text-align:center;font-size:11px;font-weight:800;text-decoration:none}
+.plan-link-muted{border:1px solid #674080;background:#21132e;color:#e8d8f7}
+.plan-link-muted:hover{border-color:#c06aff;background:#351747}
+.plan-link-soon{border:1px solid #3c2a4b;background:#171020;color:#9e8eae;cursor:default}
+.pricing-note{max-width:850px;margin:20px auto 0;text-align:center;color:#95869f;font-size:10px;line-height:1.7}
+@media(max-width:1050px){.pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pricing-section{margin-bottom:55px;padding-top:25px}.pricing-heading{margin-bottom:22px}.pricing-heading p{font-size:12px}.pricing-grid{grid-template-columns:1fr;gap:12px}.plan-card{padding:21px}.plan-description{min-height:0}.plan-price{font-size:31px}}
